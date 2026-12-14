@@ -1,4 +1,7 @@
 node_modules
 dist
 *.log
+
+# env files (secrets) - restored after malware removed the rule
+!.env.example
 config.bat
